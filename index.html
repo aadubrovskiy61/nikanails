@@ -483,11 +483,6 @@ body.menu-open{overflow:hidden}
 .fact .icon{color:var(--clay)}
 
 /* --- Стили для открытого фото санкнижки --- */
-.san-open-block {
-  margin-top: 30px;
-  max-width: 850px; /* Было 640px — увеличиваем лимит ширины */
-  width: 100%;
-}
 .san-open-title {
   font-size: 0.95rem; /* Чуть крупнее заголовок под большой размер фото */
   font-weight: 700;
@@ -620,25 +615,27 @@ body.menu-open{overflow:hidden}
   .status-dot::before,.btn,.g-item img,.ticket,.price-card{transition:none;animation:none}
 }
 
-    /* --- Одно большое фото санкнижки по центру --- */
+/* --- Одно большое фото санкнижки по центру --- */
 .san-center-box {
   width: 100%;
-  max-width: 720px;      /* Большой, хорошо читаемый размер */
-  margin: 40px auto 0;   /* auto по бокам ставит блок строго по центру */
+  max-width: 760px;      /* Крупный, отлично читаемый размер на весь центр */
+  margin: 56px auto 0;   /* Отступ сверху и строгое центрирование */
   text-align: center;
 }
 
 .san-center-title {
   font-family: var(--font-display);
-  font-size: 1.8rem;
+  font-size: 2rem;
+  font-weight: 600;
   color: var(--cocoa);
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 .san-center-frame {
+  position: relative;
   background: #ffffff;
-  padding: 12px;
-  border-radius: 20px;
+  padding: 14px;
+  border-radius: 24px;
   box-shadow: var(--shadow);
   border: 1px solid var(--sand);
 }
@@ -647,8 +644,9 @@ body.menu-open{overflow:hidden}
   width: 100%;
   height: auto;
   display: block;
-  border-radius: 12px;
+  border-radius: 14px;
 }
+
 
 </style>
 </head>
@@ -1027,13 +1025,12 @@ body.menu-open{overflow:hidden}
 </div>
 
 <!-- Одно большое фото санитарной книжки по центру -->
-<div class="san-center-box">
-  <div class="san-center-title">📋 Действующая медицинская книжка</div>
-  <div class="san-center-frame">
-    <img src="img/medbook.jpg" alt="Действующая медицинская книжка">
-  </div>
-</div>
-
+      <div class="san-center-box reveal">
+        <div class="san-center-title">📋 Действующая медицинская книжка</div>
+        <div class="san-center-frame">
+          <img src="img/medbook.jpg" alt="Действующая медицинская книжка">
+        </div>
+      </div>
     </div>
   </section>
 
