@@ -320,6 +320,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--clay);outline-offse
 .nav-link:hover,.nav-link.active{color:var(--clay)}
 .nav-link:hover::after,.nav-link.active::after{transform:scaleX(1)}
 .header-actions{display:flex;align-items:center;gap:12px}
+    
 .header-cta{display:none}
 @media(min-width:900px){
   .nav{display:flex;gap:30px}
@@ -555,14 +556,10 @@ body.menu-open{overflow:hidden}
 /* ============================================================
    12. МОБИЛЬНАЯ ПАНЕЛЬ ЗАПИСИ
    ============================================================ */
-.sticky-bar{
-  position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;
-  background:rgba(251,246,239,.95);backdrop-filter:blur(10px);
-  border-top:1px solid var(--blush-deep);
-  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
-}
-@media(min-width:900px){.sticky-bar{display:none}}
-.sticky-bar .btn{flex:1;padding:12px 10px;font-size:.85rem}
+<div class="sticky-bar">
+  <a href="#services" class="btn btn--outline">Цены</a>
+  <a href="#book" data-service="Маникюр + гель-лак (700 ₽)" class="btn btn--dark js-open-book">Записаться <svg class="icon icon--sm icon--arrow"><use href="#i-arrow"/></svg></a>
+</div>
 
 /* ============================================================
    13. ДОСТУПНОСТЬ: уменьшенные анимации
@@ -660,7 +657,7 @@ body.menu-open{overflow:hidden}
     </nav>
 
     <div class="header-actions">
-      <a href="https://dikidi.ru/#widget=221792" class="btn btn--dark btn--sm header-cta">
+      <a href="#book" data-service="Маникюр + гель-лак (700 ₽)" class="btn btn--dark btn--sm header-cta js-open-book">
         Записаться <svg class="icon icon--sm icon--arrow"><use href="#i-arrow"/></svg>
       </a>
       <button id="burgerBtn" class="burger" aria-label="Открыть меню" aria-expanded="false">
@@ -848,12 +845,12 @@ body.menu-open{overflow:hidden}
           <div class="ticket-cut" aria-hidden="true">
             <span class="ticket-scissors"><svg class="icon icon--sm"><use href="#i-scissors"/></svg></span>
           </div>
-          <div class="ticket-bottom">
+            <div class="ticket-bottom">
             <div>
               <span class="price-old">1 100 ₽</span>
               <div class="price-new">800 ₽</div>
             </div>
-            <a href="https://dikidi.ru/#widget=221792" class="btn btn--dark">
+            <a href="#book" data-service="Акция: «Знакомство с мастером» (800 ₽)" class="btn btn--dark js-open-book">
               Забронировать <svg class="icon icon--sm icon--arrow"><use href="#i-arrow"/></svg>
             </a>
           </div>
@@ -863,10 +860,14 @@ body.menu-open{overflow:hidden}
         <article class="ticket ticket--alt reveal" style="--d:.12s">
           <div class="ticket-top">
             <div class="ticket-head">
-              <div>
-                <span class="ticket-badge ticket-badge--dark">−400 ₽ новичкам</span>
-                <h3 class="ticket-title">«Длина<br>мечты»</h3>
-              </div>
+            <div>
+              <span class="price-old">1 600 ₽</span>
+              <div class="price-new">1 200 ₽</div>
+            </div>
+            <a href="#book" data-service="Акция: «Длина мечты» (1 200 ₽)" class="btn btn--dark js-open-book">
+              Забронировать <svg class="icon icon--sm icon--arrow"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
               <span class="ticket-icon"><svg class="icon icon--lg"><use href="#i-wand"/></svg></span>
             </div>
             <p class="ticket-desc">
@@ -1261,7 +1262,6 @@ body.menu-open{overflow:hidden}
 })();
 </script>
 
-    //Скрипт онлайн записи
-    <script type="text/javascript" src="https://dikidi.ru/assets/js/widget_record/widget2.min.js?v=1825777749"></script>
+
 </body>
 </html>
