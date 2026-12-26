@@ -995,14 +995,27 @@ body.menu-open{overflow:hidden}
   <div class="fact"><svg class="icon icon--sm"><use href="#i-heart"/></svg> Индивидуальный подбор формы и оттенка</div>
 </div>
 
-<!-- Открытое фото санитарной книжки -->
-<div class="san-open-block">
-  <div class="san-open-title">
-    <span class="icon">📋</span> Действующая медицинская книжка
+<!-- Карточка медицинской книжки -->
+<div class="san-card">
+  <div class="san-card-preview" onclick="document.getElementById('medbookModal').style.display='flex'" title="Нажмите, чтобы увеличить">
+    <img src="img/medbook.jpg" alt="Действующая медицинская книжка">
+    <span class="san-zoom-badge">🔍 Увеличить</span>
   </div>
-  <div class="san-photo-wrapper">
-    <div class="san-photo-bg"></div>
-    <img src="img/medbook.jpg" alt="Санитарная книжка">
+  <div class="san-card-info">
+    <div class="san-card-tag">📋 Официальный документ</div>
+    <h4>Действующая медицинская книжка</h4>
+    <p>Регулярно прохожу медосмотры и гигиеническую аттестацию. Выписка сформирована официально и проверяется по QR-коду.</p>
+    <button type="button" class="san-btn" onclick="document.getElementById('medbookModal').style.display='flex'">
+      Посмотреть документ крупно
+    </button>
+  </div>
+</div>
+
+<!-- Всплывающее окно для чтения документа во весь экран -->
+<div id="medbookModal" class="san-modal" onclick="if(event.target===this) this.style.display='none'">
+  <div class="san-modal-content">
+    <button type="button" class="san-modal-close" onclick="document.getElementById('medbookModal').style.display='none'">✕</button>
+    <img src="img/medbook.jpg" alt="Санитарная книжка в полном размере">
   </div>
 </div>
 
