@@ -467,8 +467,31 @@ body.menu-open{overflow:hidden}
 .about-badge{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);background:#fff;padding:10px 18px;border-radius:999px;font-size:.78rem;font-weight:800;display:inline-flex;align-items:center;gap:8px;box-shadow:var(--shadow);white-space:nowrap}
 .about-badge .icon{color:var(--clay)}
 .about-lead{color:var(--cocoa-soft);font-size:1rem;line-height:1.7;margin-top:18px}
-.advantages-list{display:grid;gap:12px;margin-top:22px;font-size:.93rem;color:var(--cocoa)}
-.advantages-list li{display:flex;align-items:flex-start;gap:10px;line-height:1.6}
+    
+.advantages-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+  font-size: 0.96rem;
+  color: var(--cocoa-soft); /* Тот же мягкий оттенок, что и у остального текста */
+}
+
+.advantages-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.65;
+}
+
+.advantages-list strong {
+  color: var(--cocoa); /* Заголовки пунктов чуть темнее, как акценты в тексте */
+  font-weight: 700;
+}
+
+.advantages-list .icon {
+  color: var(--clay); /* Фирменный терракотово-золотистый цвет вместо ярко-зелёного */
+  margin-top: 4px;
+}
 .cta-text{font-weight:700;color:var(--clay-dark);font-size:.95rem}
 .facts{display:grid;gap:12px;margin-top:24px}
 @media(min-width:640px){.facts{grid-template-columns:repeat(3,1fr)}}
@@ -803,7 +826,7 @@ body.menu-open{overflow:hidden}
       <div class="section-head section-head--center reveal">
         <p class="section-tag">( 01 ) — только до конца месяца</p>
         <h2 class="h2">Акции для <em class="accent">новых</em> клиентов</h2>
-        <p>Оторвите купон — и приходите знакомиться. Мест на ближайшие дни уже мало.</p>
+        <p>Сфотографируйте купон — и приходите знакомиться. Мест на ближайшие дни уже мало.</p>
       </div>
 
       <div class="promo-grid">
@@ -939,10 +962,10 @@ body.menu-open{overflow:hidden}
           </p>
 
           <ul class="advantages-list">
-            <li><span>✅</span> <strong>Безопасность на первом месте:</strong> Все инструменты проходят 3 этапа стерилизации по СанПиН (дезинфекция, ПСО, сухожар). Крафт-пакет вскрываю строго при вас! Расходники (пилочки, бафы) — одноразовые.</li>
-            <li><span>✅</span> <strong>Чистый результат:</strong> Делаю аккуратный комбинированный, аппаратный или деликатный пилочный маникюр без порезов и пропилов.</li>
-            <li><span>✅</span> <strong>Идеальные блики:</strong> Работаю с выравниванием и укреплением ногтевой пластины, чтобы покрытие держалось без отслоек.</li>
-            <li><span>✅</span> <strong>Приятный бонус:</strong> В конце процедуры вас ждет профессиональный массаж рук со специальным питательным кремом, чтобы кожа была мягкой и ухоженной.</li>
+            <li><svg class="icon icon--sm"><use href="#i-check"/></svg> <span><strong>Безопасность на первом месте:</strong> Все инструменты проходят 3 этапа стерилизации по СанПиН (дезинфекция, ПСО, сухожар). Крафт-пакет вскрываю строго при вас! Расходники (пилочки, бафы) — одноразовые.</span></li>
+            <li><svg class="icon icon--sm"><use href="#i-check"/></svg> <span><strong>Чистый результат:</strong> Делаю аккуратный комбинированный, аппаратный или деликатный пилочный маникюр без порезов и пропилов.</span></li>
+            <li><svg class="icon icon--sm"><use href="#i-check"/></svg> <span><strong>Идеальные блики:</strong> Работаю с выравниванием и укреплением ногтевой пластины, чтобы покрытие держалось без отслоек.</span></li>
+            <li><svg class="icon icon--sm"><use href="#i-check"/></svg> <span><strong>Приятный бонус:</strong> В конце процедуры вас ждет профессиональный массаж рук со специальным питательным кремом, чтобы кожа была мягкой и ухоженной.</span></li>
           </ul>
 
           <p class="cta-text">
